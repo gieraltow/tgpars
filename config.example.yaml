@@ -1,0 +1,13 @@
+# Public Telegram channel usernames without the leading @.
+channels:
+  - example_channel_one
+  - example_channel_two
+  - example_channel_three
+  - example_channel_four
+
+# Used only for the first download of a channel.
+days_back: 30
+
+db_path: data/posts.sqlite
+pause_between_channels_sec: 3
+pause_between_batches_sec: 0.5
