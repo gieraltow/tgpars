@@ -1,6 +1,6 @@
 # tgpars
 
-A Python command-line tool that exports posts from public Telegram channels into a local SQLite database. It authenticates through a regular user account via Telethon, can resume a download where it left off, and never modifies the original message text.
+A Python command-line tool that exports posts from public Telegram channels into a local SQLite database. It authenticates through a regular user account via Telethon, can resume a download where it left off
 
 ## Features
 
@@ -41,11 +41,10 @@ pip install -r requirements.txt
 
 ## Getting an API ID and API Hash
 
-1. Open [https://my.telegram.org](https://my.telegram.org) and sign in with the phone number linked to your Telegram account.
-2. Go to **API development tools**.
-3. Create an application. Any reasonable title and short description will do.
+1. Open [https://my.telegram.org](https://my.telegram.org) and sign in with the phone number linked to your Telegram account
+2. Go to **API development tools**
+3. Create an application. Any reasonable title and short description will do
 4. On the application page, find your `api_id` and `api_hash`.
-5. Never publish these values or commit them to Git.
 
 Create a local `.env` from the template:
 
@@ -160,8 +159,6 @@ Primary key: `(channel_id, message_id)`. An index on `(channel_id, date)` is als
 - `views` and `forwards` are a snapshot at export time, not final values: they may change later.
 - For unavailable, private or nonexistent channels a warning is printed and the tool moves on to the next channel.
 - The tool collects the history available to your user account. A public username alone does not guarantee that every message is accessible.
-- Log and CLI messages are currently in Russian.
-- **Do not publish exported texts or media publicly without checking the rights and terms of use.** Posts may be protected by copyright and other rights of the channel owners. Use the data in compliance with applicable law and Telegram's terms.
 
 ## Project structure
 
@@ -181,14 +178,5 @@ tests/
   test_db.py
   test_converter.py
   test_fetcher.py
-README.md       # English
-README.ru.md    # Русский
-```
-
-## Tests
-
-The tests do not contact Telegram and use an in-memory SQLite database and synthetic messages:
-
-```bash
-pytest
+README.md
 ```
