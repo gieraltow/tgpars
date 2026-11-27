@@ -1,6 +1,4 @@
-# telegram-channel-exporter
-
-**English** | [Русский](README.ru.md)
+# tgpars
 
 A Python command-line tool that exports posts from public Telegram channels into a local SQLite database. It authenticates through a regular user account via Telethon, can resume a download where it left off, and never modifies the original message text.
 
