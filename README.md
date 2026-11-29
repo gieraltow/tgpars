@@ -22,11 +22,9 @@ Texts are stored as-is: links, emoji, whitespace, line breaks and ad fragments a
 
 ## Installation
 
-Clone the repository and enter its directory:
-
 ```bash
 git clone <repository-url>
-cd telegram-channel-exporter
+cd tgpars
 ```
 
 Create a virtual environment and install the dependencies:
@@ -41,9 +39,9 @@ pip install -r requirements.txt
 
 ## Getting an API ID and API Hash
 
-1. Open [https://my.telegram.org](https://my.telegram.org) and sign in with the phone number linked to your Telegram account
+1. Open [https://my.telegram.org](https://my.telegram.org) and sign in
 2. Go to **API development tools**
-3. Create an application. Any reasonable title and short description will do
+3. Create an application
 4. On the application page, find your `api_id` and `api_hash`.
 
 Create a local `.env` from the template:
